@@ -1,5 +1,6 @@
+layout: {zmk_keyboard: temper}
 layers:
-  default:
+  Default:
   - - Q
     - W
     - F
@@ -22,12 +23,12 @@ layers:
     - {t: ., s: ':'}
     - {t: '?', s: '!'}
   - - ⌘
-    - num
+    - Num
     - {t: ⇧, s: ⇪}
     - SPACE
-    - nav
-    - {t: default, h: toggle}
-  game:
+    - Nav
+    - {t: Default, h: toggle}
+  Game:
   - - ↹
     - Q
     - W
@@ -64,7 +65,7 @@ layers:
     - {t: ▽, type: trans}
     - {t: ▽, type: trans}
     - {t: ▽, type: trans}
-  num:
+  Num:
   - - '~'
     - '@'
     - '{'
@@ -92,7 +93,7 @@ layers:
     - '0'
     - {t: ▽, type: trans}
     - {t: ▽, type: trans}
-  nav:
+  Nav:
   - - {t: ▽, type: trans}
     - {t: ▽, type: trans}
     - {t: ▽, type: trans}
@@ -129,13 +130,13 @@ layers:
     - {t: ▽, type: trans}
     - {type: held}
     - {t: ▽, type: trans}
-  fun:
-  - - {t: game, h: toggle}
+  Fun:
+  - - {t: Game, h: toggle}
     - MUTE
     - VOL DN
     - VOL UP
     - OUT USB
-    - {t: ▽, type: trans}
+    - '&studio_unlock'
     - F7
     - F8
     - F9
