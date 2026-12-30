@@ -1,0 +1,56 @@
+/*
+ * SPDX-License-Identifier: MIT
+ *
+ * Key positions shown in ZMK Studio, taken from the Temper PCB
+ * (raeedcho/temper, pcb/temper.kicad_pcb). 100 = one Choc key (18 x 17 mm).
+ * Rotation is in hundredths of a degree. Same key order as default_transform.
+ */
+
+#include <physical_layouts.dtsi>
+
+/ {
+    temper_layout: temper_layout {
+        compatible = "zmk,physical-layout";
+        display-name = "Temper";
+        transform = <&default_transform>;
+
+        keys  //                     w   h    x   y     rot   rx  ry
+            = <&key_physical_attrs 100 100    0 106       0    0   0>
+            , <&key_physical_attrs 100 100  100  35       0    0   0>
+            , <&key_physical_attrs 100 100  200   0       0    0   0>
+            , <&key_physical_attrs 100 100  300  39       0    0   0>
+            , <&key_physical_attrs 100 100  400  53       0    0   0>
+            , <&key_physical_attrs 100 100  800  53       0    0   0>
+            , <&key_physical_attrs 100 100  900  39       0    0   0>
+            , <&key_physical_attrs 100 100 1000   0       0    0   0>
+            , <&key_physical_attrs 100 100 1100  35       0    0   0>
+            , <&key_physical_attrs 100 100 1200 106       0    0   0>
+            , <&key_physical_attrs 100 100    0 206       0    0   0>
+            , <&key_physical_attrs 100 100  100 135       0    0   0>
+            , <&key_physical_attrs 100 100  200 100       0    0   0>
+            , <&key_physical_attrs 100 100  300 139       0    0   0>
+            , <&key_physical_attrs 100 100  400 153       0    0   0>
+            , <&key_physical_attrs 100 100  800 153       0    0   0>
+            , <&key_physical_attrs 100 100  900 139       0    0   0>
+            , <&key_physical_attrs 100 100 1000 100       0    0   0>
+            , <&key_physical_attrs 100 100 1100 135       0    0   0>
+            , <&key_physical_attrs 100 100 1200 206       0    0   0>
+            , <&key_physical_attrs 100 100    0 306       0    0   0>
+            , <&key_physical_attrs 100 100  100 235       0    0   0>
+            , <&key_physical_attrs 100 100  200 200       0    0   0>
+            , <&key_physical_attrs 100 100  300 239       0    0   0>
+            , <&key_physical_attrs 100 100  400 253       0    0   0>
+            , <&key_physical_attrs 100 100  800 253       0    0   0>
+            , <&key_physical_attrs 100 100  900 239       0    0   0>
+            , <&key_physical_attrs 100 100 1000 200       0    0   0>
+            , <&key_physical_attrs 100 100 1100 235       0    0   0>
+            , <&key_physical_attrs 100 100 1200 306       0    0   0>
+            , <&key_physical_attrs 100 100  267 356       0    0   0>
+            , <&key_physical_attrs 100 100  379 372    1500  429 422>
+            , <&key_physical_attrs 100 100  493 391    3000  543 441>
+            , <&key_physical_attrs 100 100  707 391 (-3000)  757 441>
+            , <&key_physical_attrs 100 100  821 372 (-1500)  871 422>
+            , <&key_physical_attrs 100 100  933 356       0    0   0>
+            ;
+    };
+};
